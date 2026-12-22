@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Marevana, a nine-room hotel by the sea</title>
+    <meta
+      name="description"
+      content="Marevana is a nine-room hotel built around a lemon tree, a few steps from the sea."
+    />
+    <meta property="og:title" content="Marevana, a nine-room hotel by the sea" />
+    <meta
+      property="og:description"
+      content="Walk in from the lane, past the lemon tree, to the terrace."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/img/share.jpg" />
+    <meta name="theme-color" content="#f3efe6" />
+    <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      as="font"
+      type="font/ttf"
+      href="assets/fonts/ReemKufi-Medium.ttf"
+      crossorigin
+    />
+    <link rel="stylesheet" href="assets/css/site.css?v=19" />
+  </head>
+  <body>
+    <header class="bar">
+      <a class="mark" href="#top">Marevana</a>
+      <nav>
+        <a href="#house">Rooms</a><a href="#breakfast" class="wide">Breakfast</a
+        ><a href="#book" class="cta">Check dates</a>
+      </nav>
+    </header>
+    <main id="top">
+      <section
+        class="walk"
+        data-wide="assets/walk/wide/f|260|.webp"
+        data-tall="assets/walk/tall/f|180|.webp"
+      >
+        <div class="stage">
+          <canvas
+            aria-label="A walk from the street gate of Marevana, through the courtyard and a room, to the sea terrace"
+            role="img"
+          ></canvas>
+          <div class="say hero" data-from="-1" data-to=".075">
+            <h1>Nine rooms<br />by the sea</h1>
+            <p class="hint">
+              Scroll to come in<svg
+                viewBox="0 0 24 24"
+                width="24"
+                height="24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <path d="M12 4v15M6 13l6 6 6-6" />
+              </svg>
+            </p>
+          </div>
+          <div class="say court" data-from=".255" data-to=".40">
+            <h2>Breakfast is in the courtyard</h2>
+            <p>Until noon, every day.</p>
+          </div>
+          <div class="say door" data-from=".50" data-to=".585">
+            <h2>Room 6<br />is open</h2>
+          </div>
+          <div class="say room" data-from=".66" data-to=".77">
+            <h2>Linen, lime<br />and quiet</h2>
+            <p>Sea rooms open straight onto the terrace.</p>
+          </div>
+          <div class="say end" data-from=".94" data-to="2">
+            <h2>Stay a while</h2>
+            <a class="cta big" href="#book">Check dates</a>
+          </div>
+          <i class="rail"><b></b></i>
+        </div>
+      </section>
+
+      <section class="house" id="house">
+        <div class="words">
+          <h2>Room 6 is on the way to the sea</h2>
+          <p>
+            Nine rooms around one courtyard. Four open onto it, three open onto the sea, and two are
+            upstairs.
+          </p>
+          <ul>
+            <li>
+              <a href="#courtyard" data-kind="courtyard"
+                ><i></i>Courtyard room <span>€140 a night</span></a
+              >
+            </li>
+            <li>
+              <a href="#sea" data-kind="sea"><i></i>Sea room <span>€195 a night</span></a>
+            </li>
+            <li>
+              <a href="#roof" data-kind="roof"><i></i>Roof room <span>€170 a night</span></a>
+            </li>
+          </ul>
+        </div>
+        <div class="plan">
+          <div class="ground">
+            <span class="lane">Lane</span
+            ><a class="r1 courtyard" href="#courtyard" aria-label="Room 1, courtyard room"
+              ><b>1</b></a
+            ><a class="r2 courtyard" href="#courtyard" aria-label="Room 2, courtyard room"
+              ><b>2</b></a
+            ><a class="r3 courtyard" href="#courtyard" aria-label="Room 3, courtyard room"
+              ><b>3</b></a
+            ><a class="r4 courtyard" href="#courtyard" aria-label="Room 4, courtyard room"
+              ><b>4</b></a
+            >
+            <span class="yard"
+              ><svg viewBox="0 0 100 110" aria-hidden="true">
+                <path
+                  d="M50 104V60M50 78l15-14M50 70L37 58"
+                  stroke="#7a5a3c"
+                  stroke-width="6"
+                  fill="none"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M50 6c17 0 24 10 25 18 12 4 15 24 2 32-7 8-20 7-27 3-8 5-21 4-27-4-13-8-9-27 3-31C28 15 35 6 50 6z"
+                  fill="#3f7d70"
+                />
+                <g fill="#f0c23f">
+                  <circle cx="38" cy="30" r="5" />
+                  <circle cx="62" cy="26" r="5" />
+                  <circle cx="55" cy="47" r="5" />
+                </g></svg
+              ><em>Courtyard</em></span
+            ><a class="r5 sea" href="#sea" aria-label="Room 5, sea room"><b>5</b></a
+            ><a class="r6 sea" href="#sea" aria-label="Room 6, sea room, the one on the walk"
+              ><b>6</b></a
+            ><a class="r7 sea" href="#sea" aria-label="Room 7, sea room"><b>7</b></a>
+            <span class="terr">Terrace</span><span class="water">Sea</span><u class="d1"></u
+            ><u class="d2"></u><u class="d3"></u><u class="d4"></u><i class="route"></i>
+          </div>
+          <div class="up">
+            <span>Upstairs</span
+            ><a class="r8 roof" href="#roof" aria-label="Room 8, roof room"><b>8</b></a
+            ><a class="r9 roof" href="#roof" aria-label="Room 9, roof room"><b>9</b></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="rooms" id="rooms">
+        <div class="shot">
+          <img
+            src="assets/img/courtyard.jpg"
+            alt="Courtyard room: a bed with a terracotta throw and green doors open onto the courtyard"
+            width="1600"
+            height="1200"
+            decoding="async"
+            loading="lazy"
+            class="on"
+          />
+          <img
+            src="assets/img/bed.jpg"
+            alt="Sea room: a wide linen bed with a sea-green throw beside the terrace door"
+            width="1600"
+            height="1200"
+            decoding="async"
+            loading="lazy"
+          />
+          <img
+            src="assets/img/roof.jpg"
+            alt="Roof room: a bed with an ochre throw, a desk and a window with the sea behind it"
+            width="1600"
+            height="1200"
+            decoding="async"
+            loading="lazy"
+          />
+        </div>
+        <div class="list">
+          <article id="courtyard" data-kind="courtyard">
+            <h3><i></i>Courtyard room</h3>
+            <p>Green doors that open onto the bricks, a step from the lemon tree. Cool all day.</p>
+            <dl>
+              <div>
+                <dt>Rooms</dt>
+                <dd>1 to 4</dd>
+              </div>
+              <div>
+                <dt>Size</dt>
+                <dd>22 m²</dd>
+              </div>
+              <div>
+                <dt>Sleeps</dt>
+                <dd>2</dd>
+              </div>
+            </dl>
+            <p class="price"><b>€140</b> a night</p>
+            <a class="pick" href="#book" data-room="courtyard">Check dates for this room</a>
+          </article>
+          <article id="sea" data-kind="sea">
+            <h3><i></i>Sea room</h3>
+            <p>The one on the walk. Its own door to the terrace, and the sea from the bed.</p>
+            <dl>
+              <div>
+                <dt>Rooms</dt>
+                <dd>5 to 7</dd>
+              </div>
+              <div>
+                <dt>Size</dt>
+                <dd>30 m²</dd>
+              </div>
+              <div>
+                <dt>Sleeps</dt>
+                <dd>3</dd>
+              </div>
+            </dl>
+            <p class="price"><b>€195</b> a night</p>
+            <a class="pick" href="#book" data-room="sea">Check dates for this room</a>
+          </article>
+          <article id="roof" data-kind="roof">
+            <h3><i></i>Roof room</h3>
+            <p>Up the stairs, under the beams. The breeze reaches here first.</p>
+            <dl>
+              <div>
+                <dt>Rooms</dt>
+                <dd>8 and 9</dd>
+              </div>
+              <div>
+                <dt>Size</dt>
+                <dd>26 m²</dd>
+              </div>
+              <div>
+                <dt>Sleeps</dt>
+                <dd>2</dd>
+              </div>
+            </dl>
+            <p class="price"><b>€170</b> a night</p>
+            <a class="pick" href="#book" data-room="roof">Check dates for this room</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="morning" id="breakfast">
+        <img
+          src="assets/img/table.jpg"
+          alt="Breakfast for two in the courtyard: coffee, croissants and a bowl of lemons"
+          width="2000"
+          height="1125"
+          loading="lazy"
+        />
+        <div class="menu">
+          <h2>Breakfast, included</h2>
+          <ul>
+            <li>Coffee, as much as you like</li>
+            <li>Croissants, warm until ten</li>
+            <li>Eggs any way you ask</li>
+            <li>Yoghurt, honey and figs</li>
+            <li>Lemonade from our own tree</li>
+          </ul>
+          <p>
+            Served in the courtyard until noon. From seven on the terrace, if you want the sea to
+            yourself.
+          </p>
+        </div>
+      </section>
+
+      <section class="know" id="know">
+        <h2>Good to know</h2>
+        <dl>
+          <div>
+            <dt>Arrive</dt>
+            <dd>From 3 pm. If you are early, leave your bags and take the bench in the shade.</dd>
+          </div>
+          <div>
+            <dt>Leave</dt>
+            <dd>By noon, after breakfast.</dd>
+          </div>
+          <div>
+            <dt>Swim</dt>
+            <dd>Forty steps down from the terrace to the rocks. Towels are by the door.</dd>
+          </div>
+          <div>
+            <dt>Park</dt>
+            <dd>Free, at the top of the lane. The lane itself is for walking.</dd>
+          </div>
+          <div>
+            <dt>Season</dt>
+            <dd>April to the end of October.</dd>
+          </div>
+          <div>
+            <dt>Cancel</dt>
+            <dd>Free up to seven days before you arrive.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="book" id="book">
+        <img src="assets/img/terrace.jpg" alt="" width="2000" height="1125" loading="lazy" />
+        <form data-booking-url="booking.html">
+          <h2>When would you like to come?</h2>
+          <p class="for" hidden></p>
+          <label>Arrive<input type="date" name="in" required /></label>
+          <label>Leave<input type="date" name="out" required /></label>
+          <label
+            >Guests<select name="guests">
+              <option>1</option>
+              <option selected>2</option>
+              <option>3</option>
+            </select></label
+          >
+          <button class="cta big">Check dates</button>
+          <p class="fold" hidden>
+            <span></span> <button type="button" class="back">Change</button>
+          </p>
+          <div class="answer" role="status" aria-live="polite"></div>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <span class="mark">Marevana</span>
+      <p>A nine-room hotel by the sea</p>
+      <nav>
+        <a href="#house">Rooms</a><a href="#breakfast">Breakfast</a><a href="#know">Good to know</a
+        ><a href="#book">Check dates</a>
+      </nav>
+    </footer>
+    <script src="assets/js/walk.js?v=19" defer></script>
+    <script src="assets/js/book.js?v=19" defer></script>
+  </body>
+</html>
