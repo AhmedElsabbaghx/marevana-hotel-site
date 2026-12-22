@@ -1,3 +1,4 @@
+/*! © 2026 Ahmed Elsabbagh. All rights reserved. */
 // Shows what the date check handed over. A live hotel replaces this page with its booking service.
 (() => {
   // Room id: name, price per night, photo

@@ -30,3 +30,8 @@ Then open http://127.0.0.1:4330
 
 ## Fonts
 Reem Kufi and Readex Pro, both under the SIL Open Font License. See `site/assets/fonts/OFL.txt`.
+
+## Author and rights
+Designed and built by **Ahmed Elsabbagh**.
+
+© 2026 Ahmed Elsabbagh. All rights reserved. The code is public for viewing only: see [LICENSE](LICENSE).

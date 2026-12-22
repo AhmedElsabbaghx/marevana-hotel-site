@@ -1,3 +1,4 @@
+/*! © 2026 Ahmed Elsabbagh. All rights reserved. */
 // Scroll-driven walk. Frames download as files, coarse to fine; only the ones near the visitor are kept decoded,
 // and decoding happens off the main thread, so scrolling never waits for an image.
 (() => {

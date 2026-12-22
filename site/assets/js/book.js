@@ -1,3 +1,4 @@
+/*! © 2026 Ahmed Elsabbagh. All rights reserved. */
 // Date check: season, rooms that fit, total per room. The chosen room and dates go to the hotel's external booking service:
 // set data-booking-url on the form to connect it.
 (() => {

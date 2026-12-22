@@ -1,3 +1,4 @@
+/*! © 2026 Ahmed Elsabbagh. All rights reserved. */
 @font-face {
   font-family: Kufi;
   src: url(../fonts/ReemKufi-Medium.ttf);
@@ -877,6 +878,10 @@ footer {
   gap: 26px;
   flex-wrap: wrap;
   padding: 44px clamp(20px, 3.4vw, 56px);
+}
+footer .credit {
+  flex-basis: 100%;
+  font-size: 15px;
 }
 footer nav {
   margin-left: auto;
